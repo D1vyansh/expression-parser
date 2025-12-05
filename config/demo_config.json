@@ -1,0 +1,4 @@
+{
+    "x-values": "select(time) | filter(param1 == 1)",
+    "y-values": "select(param2) | filter(param1 == 1) | compute(param2 + param3)"
+}
